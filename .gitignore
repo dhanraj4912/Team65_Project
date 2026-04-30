@@ -1,0 +1,32 @@
+#. Local environment files
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Node modules
+node_modules/
+
+# Database files
+voicecare.db
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Editor and tooling
+.vscode/
+.idea/
+.pytest_cache/
+pip-wheel-metadata/
+
+# Build/dist
+build/
+dist/
+*.egg-info/
